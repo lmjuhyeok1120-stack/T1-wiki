@@ -1,9 +1,9 @@
 let playerImages = [
-  "media/Zeus.jpg",
-  "media/ Oner.jpg",
-  "media/Faker.jpg",
-  "media/Paze.jpg",
-  "media/Keria.jpg",
+  "Zeus.jpg",
+  "Oner.jpg",
+  "Faker.jpg",
+  "Paze.jpg",
+  "Keria.jpg",
 ];
 
 let playerInfo = [
