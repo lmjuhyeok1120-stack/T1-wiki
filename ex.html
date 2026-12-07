@@ -1,0 +1,207 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>T1 백과사전</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="script.js"></script>
+
+    <style>
+      @font-face {
+        font-family: "YeogiOttaeJalnan";
+        src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff")
+          format("woff");
+        font-weight: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "SchoolSafetyRoundedSmile";
+        src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-5@1.0/HakgyoansimDunggeunmisoTTF-B.woff2")
+          format("woff2");
+        font-weight: 700;
+        font-display: swap;
+      }
+
+      body {
+        font-family: "SchoolSafetyRoundedSmile", sans-serif;
+        background-color: #111111;
+        color: #ffffff;
+        margin: 0 auto;
+      }
+
+      h1,
+      h3 {
+        font-family: "YeogiOttaeJalnan", sans-serif;
+        color: #e2012d;
+      }
+
+      p {
+        font-size: 16px;
+        line-height: 1.6;
+      }
+
+      hr {
+        border: 1px solid #e2012d;
+      }
+
+      .section-box {
+        background-color: #1e1e1e;
+        margin: 20px;
+        padding: 20px;
+        border: 1px solid #333333;
+      }
+
+      #main-header {
+        background-color: #000000;
+        text-align: center;
+        padding: 15px 0 0 0;
+        border-bottom: 3px solid #e2012d;
+      }
+
+      #main-header h1 {
+        margin: 0 0 15px 0;
+      }
+
+      /* 양옆 여백 없이 가로 꽉 채우기 */
+      .header-banner {
+        display: flex;
+        width: 100%;
+        height: 250px;
+        gap: 0;
+      }
+
+      .side-player {
+        flex: 1;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+      }
+
+      nav a:hover {
+        background-color: #e2012d;
+        color: white;
+      }
+
+      .roster-img {
+        width: 300px;
+        height: 350px;
+        object-fit: cover;
+        object-position: top;
+        transition: width 1s;
+      }
+
+      .roster-img:hover {
+        width: 340px;
+      }
+    </style>
+  </head>
+
+  <body onload="drawImage()">
+    <!-- 헤더 영역: 제목 맨 위 -> 아래에 여백 없이 꽉 찬 사진 -->
+    <div id="main-header">
+      <h1>T1 백과사전</h1>
+      <div class="header-banner">
+        <img src="media/Zeus.jpg" alt="선수1" class="side-player" />
+        <img src="media/Oner.jpg" alt="선수2" class="side-player" />
+        <img src="media/Faker.jpg" alt="선수3" class="side-player" />
+        <img src="media/Paze.jpg" alt="선수4" class="side-player" />
+        <img src="media/Keria.jpg" alt="선수5" class="side-player" />
+      </div>
+    </div>
+
+    <nav>
+      <a href="#intro">1. 구단 소개</a> |
+      <a href="#history">2. 주요 우승 기록</a> |
+      <a href="#roster">3. 선수단 도감</a> |
+      <a href="#favorite-scene">4. 나의 최애 장면</a>
+    </nav>
+
+    <hr />
+
+    <!-- 섹션 1: 구단 소개 -->
+    <div id="intro" class="section-box">
+      <h3>1. 구단 소개</h3>
+      <p id="intro-text">
+        T1은 2004년 SK텔레콤 T1이라는 이름으로 창단된 한국의 프로 e스포츠
+        구단으로, 스타크래프트 시절부터 한국 e스포츠 역사와 함께해 온
+        명문입니다. 2013년 리그 오브 레전드 팀을 꾸려 같은 해 첫 월드 챔피언십
+        우승을 차지하며 세계 무대에 이름을 알렸습니다. 이후 2015년과 2016년에도
+        우승해 초창기 전성기를 이어갔습니다. 2019년에는 SK텔레콤과 미국 컴캐스트
+        스펙타코어의 합작 법인으로 운영되면서 지금의 구단명인 T1으로
+        바뀌었습니다. 2023년부터 2025년까지는 월드 챔피언십에서 3년 연속
+        우승(3연패)을 달성해, 통산 6회 우승으로 이 대회 최다 우승 구단의 위치를
+        굳혔습니다. 구단의 상징인 미드 라이너 Faker(이상혁)는 2013년 데뷔 이후
+        T1 소속으로 활약하며 e스포츠 역사상 가장 위대한 선수로 평가받습니다.
+        T1은 서울을 연고로 한국 프로 리그인 LCK에 참가하고 있고, 국내외에서
+        팬층이 매우 두터운 구단으로 알려져 있습니다.
+      </p>
+      <input
+        type="button"
+        value="본문 글자 크게 & 강조"
+        onclick="changeTextStyle()"
+      />
+      <input
+        type="button"
+        value="원래 스타일로 복구"
+        onclick="resetTextStyle()"
+      />
+    </div>
+
+    <!-- 섹션 2: 주요 우승 기록 -->
+    <div id="history" class="section-box">
+      <h3>2. 주요 우승 기록</h3>
+      <p></p>
+      <ul>
+        <li>LoL 월드 챔피언십(Worlds) 우승: 2013, 2015, 2016, 2023, 2024</li>
+        <li>MSI (Mid-Season Invitational) 우승: 2016, 2017</li>
+        <li>LCK (League of Legends Champions Korea) 최다 우승 (V10 달성)</li>
+      </ul>
+    </div>
+
+    <!-- 섹션 3: 선수단 도감 -->
+    <div id="roster" class="section-box">
+      <h3>3. T1 선수단 도감</h3>
+      <p>
+        콤보박스에서 선수를 선택하거나 버튼을 눌러 선수 사진을 확인해보세요.
+      </p>
+
+      <form>
+        <select id="playerSelect" onchange="drawImage()">
+          <option value="0" selected>Zeus (탑)</option>
+          <option value="1">Oner (정글)</option>
+          <option value="2">Faker (미드)</option>
+          <option value="3">Gumayusi (원딜)</option>
+          <option value="4">Keria (서포터)</option>
+        </select>
+        <input type="button" value="다음 선수 보기" onclick="nextPlayer()" />
+      </form>
+      <br />
+      <div>
+        <img
+          id="playerImage"
+          class="roster-img"
+          src="media/Zeus.png"
+          alt="선수 이미지"
+        />
+        <p id="playerDesc">선수 설명이 여기에 표시됩니다.</p>
+      </div>
+    </div>
+
+    <!-- 섹션 4: 나의 최애 장면 (동영상) -->
+    <div id="favorite-scene" class="section-box">
+      <h3>4. 나의 최애 장면</h3>
+      <p>가장 기억에 남는 T1의 명장면 영상입니다.</p>
+      <video src="media//faker sence.mp4" width="640" height="360" controls>
+        브라우저가 video 태그를 지원하지 않습니다.
+      </video>
+    </div>
+
+    <hr />
+
+    <footer>
+      <p>202678180 임주혁</p>
+    </footer>
+  </body>
+</html>
